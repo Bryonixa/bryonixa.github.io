@@ -1,269 +1,491 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Bryonixa | Software para tu negocio</title>
+<title>Bryonixa | Software para tu negocio</title>
+<meta name="description" content="Software Bryonixa para profesionales y negocios. Descarga SALONEST para Android.">
 
-  <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+<style>
+:root {
+  /* Identidad Bryonixa */
+  --black: #101114;
+  --space: #35383E;
+  --white: #FFFFFF;
 
-    body {
-      font-family: Arial, Helvetica, sans-serif;
-      background:
-        radial-gradient(circle at top, #24272d 0%, #111318 35%, #050506 75%);
-      color: white;
-      min-height: 100vh;
-    }
+  /* Identidad SALONEST */
+  --salonest-pink: #DFA8BA;
+  --salonest-ivory: #FFF9F7;
+  --salonest-champagne: #DCC6A5;
+  --salonest-plum: #593849;
 
-    .container {
-      width: 92%;
-      max-width: 520px;
-      margin: auto;
-      padding: 55px 0 45px;
-    }
+  --muted: #A5A7AC;
+  --card: #191B20;
+  --border: #34373E;
+}
 
-    /* BRYONIXA */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
 
-    .brand {
-      text-align: center;
-      margin-bottom: 45px;
-    }
+html {
+  scroll-behavior: smooth;
+}
 
-    .logo {
-      width: 82px;
-      height: 82px;
-      margin: 0 auto 20px;
-      border-radius: 22px;
-      background: linear-gradient(145deg, #31343b, #101114);
-      border: 1px solid #454850;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 34px;
-      font-weight: bold;
-      letter-spacing: -3px;
-      box-shadow: 0 15px 45px rgba(0,0,0,.45);
-    }
+body {
+  min-height: 100vh;
+  font-family: "Montserrat", "Segoe UI", Arial, sans-serif;
+  background:
+    radial-gradient(circle at 50% -10%, #35383E 0%, #191B20 27%, #101114 58%, #08090B 100%);
+  color: var(--white);
+}
 
-    .brand h1 {
-      font-size: 31px;
-      letter-spacing: 5px;
-      font-weight: 700;
-    }
+.page {
+  width: 92%;
+  max-width: 540px;
+  margin: auto;
+  padding: 48px 0 36px;
+}
 
-    .brand p {
-      color: #a8abb2;
-      font-size: 14px;
-      margin-top: 11px;
-      line-height: 1.5;
-    }
 
-    /* PRODUCTO */
+/* ---------- BRYONIXA ---------- */
 
-    .product {
-      background: rgba(27,29,34,.88);
-      border: 1px solid #34373e;
-      border-radius: 24px;
-      padding: 28px;
-      box-shadow: 0 20px 60px rgba(0,0,0,.35);
-      margin-bottom: 20px;
-    }
+.brand {
+  text-align: center;
+  margin-bottom: 38px;
+}
 
-    .badge {
-      display: inline-block;
-      background: #292c32;
-      border: 1px solid #3d4047;
-      color: #c9cbd0;
-      padding: 7px 12px;
-      border-radius: 20px;
-      font-size: 11px;
-      margin-bottom: 18px;
-    }
+.brand-logo {
+  width: min(310px, 78%);
+  height: auto;
+  display: block;
+  margin: 0 auto 20px;
+  filter: drop-shadow(0 14px 30px rgba(0,0,0,.55));
+}
 
-    .product h2 {
-      font-size: 29px;
-      margin-bottom: 10px;
-    }
+.brand-line {
+  width: 42px;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #FFFFFF,
+    transparent
+  );
+  margin: 0 auto 18px;
+}
 
-    .product-description {
-      color: #b6b8bd;
-      line-height: 1.6;
-      font-size: 14px;
-      margin-bottom: 21px;
-    }
+.brand-tagline {
+  color: #B9BBC0;
+  font-size: 13px;
+  line-height: 1.65;
+  letter-spacing: .25px;
+}
 
-    .features {
-      margin-bottom: 25px;
-    }
 
-    .feature {
-      color: #dedfe2;
-      font-size: 13px;
-      margin: 9px 0;
-    }
+/* ---------- SALONEST ---------- */
 
-    /* BOTONES */
+.product-card {
+  position: relative;
+  overflow: hidden;
 
-    .button {
-      display: block;
-      width: 100%;
-      padding: 16px;
-      border-radius: 13px;
-      text-decoration: none;
-      text-align: center;
-      font-size: 14px;
-      font-weight: bold;
-      transition: .2s;
-    }
+  background:
+    linear-gradient(
+      145deg,
+      rgba(34,36,42,.96),
+      rgba(20,21,25,.98)
+    );
 
-    .download {
-      background: white;
-      color: #08090a;
-      margin-bottom: 11px;
-    }
+  border: 1px solid var(--border);
+  border-radius: 26px;
+  padding: 28px;
 
-    .download:hover {
-      transform: translateY(-2px);
-      background: #e7e7e7;
-    }
+  box-shadow:
+    0 25px 70px rgba(0,0,0,.42),
+    inset 0 1px 0 rgba(255,255,255,.035);
+}
 
-    .whatsapp {
-      background: #202228;
-      border: 1px solid #3b3e45;
-      color: white;
-    }
+.product-card::before {
+  content: "";
+  position: absolute;
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
 
-    .whatsapp:hover {
-      background: #292c32;
-    }
+  background: var(--salonest-pink);
+  opacity: .08;
+  filter: blur(35px);
 
-    .version {
-      text-align: center;
-      color: #74777e;
-      font-size: 11px;
-      margin-top: 15px;
-    }
+  right: -65px;
+  top: -70px;
+}
 
-    /* CONTACTO */
+.product-top {
+  position: relative;
+  z-index: 1;
+}
 
-    .support {
-      text-align: center;
-      padding: 25px 15px 10px;
-    }
+.product-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
 
-    .support h3 {
-      font-size: 15px;
-      margin-bottom: 8px;
-    }
+  padding: 7px 11px;
+  border-radius: 20px;
 
-    .support p {
-      color: #85888f;
-      font-size: 12px;
-      line-height: 1.5;
-    }
+  background: rgba(223,168,186,.10);
+  border: 1px solid rgba(223,168,186,.28);
 
-    footer {
-      text-align: center;
-      color: #55585e;
-      font-size: 11px;
-      margin-top: 35px;
-    }
+  color: var(--salonest-pink);
 
-    @media (max-width: 500px) {
-      .container {
-        padding-top: 38px;
-      }
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
 
-      .brand h1 {
-        font-size: 27px;
-      }
+  margin-bottom: 19px;
+}
 
-      .product {
-        padding: 23px;
-      }
-    }
-  </style>
+.status-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--salonest-pink);
+  box-shadow: 0 0 10px rgba(223,168,186,.8);
+}
+
+.product-name {
+  font-size: 31px;
+  font-weight: 750;
+  letter-spacing: -.6px;
+  color: var(--salonest-ivory);
+  margin-bottom: 6px;
+}
+
+.product-subtitle {
+  color: var(--salonest-champagne);
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 17px;
+}
+
+.product-description {
+  color: #B6B8BD;
+  font-size: 14px;
+  line-height: 1.65;
+  margin-bottom: 23px;
+}
+
+
+/* ---------- FUNCIONES ---------- */
+
+.features {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 9px;
+  margin-bottom: 26px;
+}
+
+.feature {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  background: rgba(255,255,255,.025);
+  border: 1px solid rgba(255,255,255,.055);
+
+  border-radius: 11px;
+  padding: 10px;
+
+  color: #D9DADD;
+  font-size: 11px;
+}
+
+.feature-icon {
+  color: var(--salonest-pink);
+  font-size: 11px;
+}
+
+
+/* ---------- BOTONES ---------- */
+
+.button {
+  position: relative;
+  z-index: 1;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+
+  width: 100%;
+  min-height: 52px;
+
+  border-radius: 14px;
+  text-decoration: none;
+
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .6px;
+
+  transition:
+    transform .2s ease,
+    box-shadow .2s ease,
+    background .2s ease;
+}
+
+.download {
+  color: var(--salonest-plum);
+
+  background:
+    linear-gradient(
+      135deg,
+      var(--salonest-ivory),
+      #F6E9E9
+    );
+
+  border: 1px solid rgba(255,255,255,.8);
+
+  box-shadow:
+    0 10px 30px rgba(223,168,186,.13);
+
+  margin-bottom: 10px;
+}
+
+.download:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    0 14px 35px rgba(223,168,186,.22);
+}
+
+.whatsapp {
+  color: var(--white);
+  background: #27292F;
+  border: 1px solid #3B3E45;
+}
+
+.whatsapp:hover {
+  transform: translateY(-2px);
+  background: #303239;
+}
+
+.version {
+  text-align: center;
+  color: #74777E;
+  font-size: 10px;
+  margin-top: 16px;
+}
+
+
+/* ---------- SOPORTE ---------- */
+
+.support {
+  text-align: center;
+  padding: 28px 20px 5px;
+}
+
+.support-title {
+  color: #E7E8EA;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 7px;
+}
+
+.support-text {
+  color: #85888F;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+
+/* ---------- FOOTER ---------- */
+
+footer {
+  border-top: 1px solid rgba(255,255,255,.05);
+  margin-top: 31px;
+  padding-top: 20px;
+
+  text-align: center;
+  color: #60636A;
+
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+.footer-brand {
+  color: #8D9096;
+}
+
+
+/* ---------- MÓVIL ---------- */
+
+@media (max-width: 520px) {
+
+  .page {
+    width: 91%;
+    padding-top: 35px;
+  }
+
+  .brand-logo {
+    width: 70%;
+  }
+
+  .product-card {
+    padding: 23px;
+    border-radius: 22px;
+  }
+
+  .product-name {
+    font-size: 28px;
+  }
+
+  .features {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
 </head>
+
 
 <body>
 
-  <main class="container">
+<main class="page">
 
-    <section class="brand">
 
-      <div class="logo">B</div>
+  <!-- BRYONIXA -->
 
-      <h1>BRYONIXA</h1>
+  <header class="brand">
 
-      <p>
-        Software diseñado para simplificar<br>
-        la gestión de tu negocio.
+    <img
+      src="bryonixa-logo.png"
+      alt="Bryonixa"
+      class="brand-logo"
+    >
+
+    <div class="brand-line"></div>
+
+    <p class="brand-tagline">
+      Tecnología simple para gestionar<br>
+      y hacer crecer tu negocio.
+    </p>
+
+  </header>
+
+
+
+  <!-- SALONEST -->
+
+  <section class="product-card">
+
+    <div class="product-top">
+
+      <div class="product-label">
+        <span class="status-dot"></span>
+        DISPONIBLE PARA ANDROID
+      </div>
+
+      <h1 class="product-name">
+        SALONEST
+      </h1>
+
+      <p class="product-subtitle">
+        Gestión para profesionales y salones de belleza
       </p>
-
-    </section>
-
-
-    <section class="product">
-
-      <span class="badge">ANDROID · DISPONIBLE</span>
-
-      <h2>SALONEST</h2>
 
       <p class="product-description">
-        Gestiona de forma sencilla tu trabajo como profesional
-        de la belleza o administra tu salón desde un solo lugar.
+        Organiza tus citas, clientes, servicios y finanzas
+        desde una sola aplicación diseñada para simplificar
+        el día a día de tu negocio.
       </p>
 
+
       <div class="features">
-        <div class="feature">✓ Agenda y citas</div>
-        <div class="feature">✓ Gestión de clientes</div>
-        <div class="feature">✓ Ingresos y gastos</div>
-        <div class="feature">✓ Trabajadoras, salarios y comisiones</div>
-        <div class="feature">✓ Funciona sin conexión a internet</div>
+
+        <div class="feature">
+          <span class="feature-icon">●</span>
+          Agenda y citas
+        </div>
+
+        <div class="feature">
+          <span class="feature-icon">●</span>
+          Gestión de clientes
+        </div>
+
+        <div class="feature">
+          <span class="feature-icon">●</span>
+          Ingresos y gastos
+        </div>
+
+        <div class="feature">
+          <span class="feature-icon">●</span>
+          Salarios y comisiones
+        </div>
+
+        <div class="feature">
+          <span class="feature-icon">●</span>
+          Reportes del negocio
+        </div>
+
+        <div class="feature">
+          <span class="feature-icon">●</span>
+          Funciona sin internet
+        </div>
+
       </div>
+
 
       <a
         class="button download"
-        href="https://github.com/Bryonixa/Salonest-Downloads/releases/download/v1.0.0/SALONEST.v1.0.0.apk">
+        href="https://github.com/Bryonixa/Salonest-Downloads/releases/download/v1.0.0/SALONEST.v1.0.0.apk"
+      >
         ↓ DESCARGAR SALONEST
       </a>
 
+
       <a
         class="button whatsapp"
-        href="https://wa.me/5352378900">
-        CONTACTAR POR WHATSAPP
+        href="https://wa.me/5352378900"
+      >
+        ATENCIÓN AL CLIENTE
       </a>
 
+
       <div class="version">
-        SALONEST v1.0.0 · Android
+        SALONEST v1.0.0 · Android · Bryonixa
       </div>
 
-    </section>
+    </div>
+
+  </section>
 
 
-    <section class="support">
 
-      <h3>Atención al Cliente Bryonixa</h3>
+  <!-- SOPORTE -->
 
-      <p>
-        ¿Necesitas activar tu licencia, renovar tu suscripción
-        o recibir asistencia? Estamos para ayudarte.
-      </p>
+  <section class="support">
 
-    </section>
+    <p class="support-title">
+      Atención al Cliente Bryonixa
+    </p>
+
+    <p class="support-text">
+      Solicita tu licencia, renueva tu suscripción
+      o recibe asistencia directamente con nuestro equipo.
+    </p>
+
+  </section>
 
 
-    <footer>
-      © 2026 Bryonixa · Todos los derechos reservados
-    </footer>
 
-  </main>
+  <footer>
+    <span class="footer-brand">BRYONIXA</span><br>
+    © 2026 Bryonixa · Todos los derechos reservados
+  </footer>
+
+
+</main>
 
 </body>
 </html>
