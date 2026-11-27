@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Bryonixa | Software para tu negocio</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background:
+        radial-gradient(circle at top, #24272d 0%, #111318 35%, #050506 75%);
+      color: white;
+      min-height: 100vh;
+    }
+
+    .container {
+      width: 92%;
+      max-width: 520px;
+      margin: auto;
+      padding: 55px 0 45px;
+    }
+
+    /* BRYONIXA */
+
+    .brand {
+      text-align: center;
+      margin-bottom: 45px;
+    }
+
+    .logo {
+      width: 82px;
+      height: 82px;
+      margin: 0 auto 20px;
+      border-radius: 22px;
+      background: linear-gradient(145deg, #31343b, #101114);
+      border: 1px solid #454850;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 34px;
+      font-weight: bold;
+      letter-spacing: -3px;
+      box-shadow: 0 15px 45px rgba(0,0,0,.45);
+    }
+
+    .brand h1 {
+      font-size: 31px;
+      letter-spacing: 5px;
+      font-weight: 700;
+    }
+
+    .brand p {
+      color: #a8abb2;
+      font-size: 14px;
+      margin-top: 11px;
+      line-height: 1.5;
+    }
+
+    /* PRODUCTO */
+
+    .product {
+      background: rgba(27,29,34,.88);
+      border: 1px solid #34373e;
+      border-radius: 24px;
+      padding: 28px;
+      box-shadow: 0 20px 60px rgba(0,0,0,.35);
+      margin-bottom: 20px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #292c32;
+      border: 1px solid #3d4047;
+      color: #c9cbd0;
+      padding: 7px 12px;
+      border-radius: 20px;
+      font-size: 11px;
+      margin-bottom: 18px;
+    }
+
+    .product h2 {
+      font-size: 29px;
+      margin-bottom: 10px;
+    }
+
+    .product-description {
+      color: #b6b8bd;
+      line-height: 1.6;
+      font-size: 14px;
+      margin-bottom: 21px;
+    }
+
+    .features {
+      margin-bottom: 25px;
+    }
+
+    .feature {
+      color: #dedfe2;
+      font-size: 13px;
+      margin: 9px 0;
+    }
+
+    /* BOTONES */
+
+    .button {
+      display: block;
+      width: 100%;
+      padding: 16px;
+      border-radius: 13px;
+      text-decoration: none;
+      text-align: center;
+      font-size: 14px;
+      font-weight: bold;
+      transition: .2s;
+    }
+
+    .download {
+      background: white;
+      color: #08090a;
+      margin-bottom: 11px;
+    }
+
+    .download:hover {
+      transform: translateY(-2px);
+      background: #e7e7e7;
+    }
+
+    .whatsapp {
+      background: #202228;
+      border: 1px solid #3b3e45;
+      color: white;
+    }
+
+    .whatsapp:hover {
+      background: #292c32;
+    }
+
+    .version {
+      text-align: center;
+      color: #74777e;
+      font-size: 11px;
+      margin-top: 15px;
+    }
+
+    /* CONTACTO */
+
+    .support {
+      text-align: center;
+      padding: 25px 15px 10px;
+    }
+
+    .support h3 {
+      font-size: 15px;
+      margin-bottom: 8px;
+    }
+
+    .support p {
+      color: #85888f;
+      font-size: 12px;
+      line-height: 1.5;
+    }
+
+    footer {
+      text-align: center;
+      color: #55585e;
+      font-size: 11px;
+      margin-top: 35px;
+    }
+
+    @media (max-width: 500px) {
+      .container {
+        padding-top: 38px;
+      }
+
+      .brand h1 {
+        font-size: 27px;
+      }
+
+      .product {
+        padding: 23px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="container">
+
+    <section class="brand">
+
+      <div class="logo">B</div>
+
+      <h1>BRYONIXA</h1>
+
+      <p>
+        Software diseñado para simplificar<br>
+        la gestión de tu negocio.
+      </p>
+
+    </section>
+
+
+    <section class="product">
+
+      <span class="badge">ANDROID · DISPONIBLE</span>
+
+      <h2>SALONEST</h2>
+
+      <p class="product-description">
+        Gestiona de forma sencilla tu trabajo como profesional
+        de la belleza o administra tu salón desde un solo lugar.
+      </p>
+
+      <div class="features">
+        <div class="feature">✓ Agenda y citas</div>
+        <div class="feature">✓ Gestión de clientes</div>
+        <div class="feature">✓ Ingresos y gastos</div>
+        <div class="feature">✓ Trabajadoras, salarios y comisiones</div>
+        <div class="feature">✓ Funciona sin conexión a internet</div>
+      </div>
+
+      <a
+        class="button download"
+        href="https://github.com/Bryonixa/Salonest-Downloads/releases/download/v1.0.0/SALONEST.v1.0.0.apk">
+        ↓ DESCARGAR SALONEST
+      </a>
+
+      <a
+        class="button whatsapp"
+        href="https://wa.me/5352378900">
+        CONTACTAR POR WHATSAPP
+      </a>
+
+      <div class="version">
+        SALONEST v1.0.0 · Android
+      </div>
+
+    </section>
+
+
+    <section class="support">
+
+      <h3>Atención al Cliente Bryonixa</h3>
+
+      <p>
+        ¿Necesitas activar tu licencia, renovar tu suscripción
+        o recibir asistencia? Estamos para ayudarte.
+      </p>
+
+    </section>
+
+
+    <footer>
+      © 2026 Bryonixa · Todos los derechos reservados
+    </footer>
+
+  </main>
+
+</body>
+</html>
