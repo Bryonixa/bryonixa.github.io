@@ -1,0 +1,82 @@
+.pelate {
+  font-family: "Roboto", "Segoe UI", system-ui, sans-serif;
+  --panel: #191f17;
+  --border: #44533b;
+}
+
+.salonest {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  --panel: #faedf1;
+  --accent: #593849;
+}
+
+.salonest h2, .salonest h3, .salonest .product-headline {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.pelate .hero-bg {
+  background: radial-gradient(ellipse at 80% 40%, #344923, #141912 47%, #101214 80%);
+}
+
+.salonest .hero-bg {
+  background: radial-gradient(ellipse at 78% 39%, #dfa8ba, #fae9ed 50%, #fff9f7 83%);
+}
+
+.product-headline {
+  font-size: clamp(1.55rem, 3.4vw, 2.75rem);
+  line-height: 1.1;
+  font-weight: 800;
+  color: var(--text);
+  margin-bottom: .45em;
+}
+
+.product-phone {
+  width: min(100%, 16rem);
+  margin: 0 auto;
+  border: .4rem solid #222322;
+  border-radius: 1.5rem;
+  overflow: hidden;
+  box-shadow: 0 1.3rem 2.8rem #0004;
+}
+
+.product-phone img { width: 100%; }
+.salonest .product-phone { border-color: #593849; }
+.salonest .meta { color: #593849; }
+
+.agenda-showcase {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: clamp(1.5rem, 5vw, 4rem);
+  border-block: 1px solid var(--border);
+}
+
+.agenda-showcase p { max-width: 40ch; }
+
+@media (max-width: 42rem) {
+  .agenda-showcase { grid-template-columns: 1fr; }
+  .product-phone { width: min(68%, 16rem); }
+}
+
+.hero .download-button {
+  display: inline-grid;
+  place-items: center;
+  min-height: 3.5rem;
+  padding: .85rem 1.35rem;
+  border-radius: .85rem;
+  font-size: clamp(1.05rem, 2vw, 1.25rem);
+  text-align: center;
+}
+
+@media (max-width: 30rem) {
+  .hero .download-button { width: 100%; }
+}
+
+.product-brand {
+  display: flex;
+  align-items: center;
+  gap: clamp(.6rem, 2vw, 1.15rem);
+}
+.pelate .product-brand img { width: min(100%, 26rem); }
+.salonest .product-brand img:first-child { width: clamp(3.5rem, 11vw, 7rem); flex: none; }
+.salonest .product-brand img:last-child { width: min(100%, 20rem); min-width: 0; }

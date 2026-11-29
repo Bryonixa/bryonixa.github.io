@@ -3,32 +3,59 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Aplicaciones de Bryonixa para barberos, profesionales de belleza y salones.">
+  <meta name="description" content="Bryonixa desarrolla software para negocios y aplicaciones para la vida diaria.">
   <title>Bryonixa | Software para tu negocio</title>
   <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="assets/portada.css">
 </head>
 <body class="home">
-<header><div class="wrap"><a class="brand" href="./"><img src="assets/bryonixa.webp" width="25" height="17" alt="">BRYONIXA</a><nav aria-label="Principal"><a href="#productos">Aplicaciones</a><a href="#contacto">Contacto</a></nav></div></header>
+<header><div class="wrap"><a class="brand" href="index.html"><img src="assets/bryonixa-chrome-wordmark.webp" width="480" height="144" alt="Bryonixa"></a><nav aria-label="Principal"><details class="app-menu">
+      <summary>Aplicaciones</summary>
+      <ul>
+        <li><a href="pelate/index.html">PÉLATE</a></li>
+        <li><a href="salonest/index.html">SALONEST</a></li>
+      </ul>
+    </details>
+    <a href="#contacto">Contacto</a></nav></div></header>
 <main>
 <div class="hero-bg">
   <div class="hero wrap">
     <div>
-      <h1>Software para tu negocio</h1>
-      <p class="lead">Aplicaciones para organizar tu trabajo diario, desde las citas hasta los ingresos.</p>
+      <h1>Software para<br>tu negocio</h1>
+      <p class="lead">En Bryonixa desarrollamos software que simplifica el trabajo diario. Diseñamos herramientas claras y fáciles de usar para que profesionales y empresas puedan organizar su operación, consultar la información que necesitan y tomar decisiones con mayor claridad.</p>
       <a class="button" href="#productos">Ver aplicaciones</a>
     </div>
-    <img class="hero-mark" src="assets/bryonixa.webp" width="160" height="109" alt="">
+    <img class="hero-mark" src="assets/bryonixa-chrome-mark.webp" width="800" height="544" alt="" fetchpriority="high">
   </div>
 </div>
 <section class="wrap" id="productos">
   <h2>Aplicaciones</h2>
-  <div class="grid">
-    <a class="product card" style="--product-color:#a3ff12" href="pelate/">
-      <h3>PÉLATE</h3><p>Agenda, clientes e ingresos para barberos independientes.</p><strong>Ver PÉLATE</strong>
-    </a>
-    <a class="product card" style="--product-color:#dfa8ba" href="salonest/">
-      <h3>SALONEST</h3><p>Citas, clientas y comisiones para profesionales de belleza y salones.</p><strong>Ver SALONEST</strong>
-    </a>
+  <div class="catalog-grid">
+    <article class="catalog-card catalog-pelate" id="tarjeta-pelate" tabindex="-1">
+      <a class="catalog-entry" href="pelate/index.html" aria-label="Ver aplicación PÉLATE">
+        <h3 class="catalog-brand"><img src="assets/pelate-neon.webp" width="680" height="265" alt="PÉLATE" loading="lazy"></h3>
+        <div class="catalog-copy">
+          <p>Organiza tus turnos, clientes y cobros desde tu barbería.</p>
+          <div class="catalog-footer">
+            <span class="catalog-platform">Android · Sin internet</span>
+            <span class="catalog-action">Ver aplicación</span>
+          </div>
+        </div>
+      </a>
+    </article>
+    <article class="catalog-card catalog-salonest" id="tarjeta-salonest" tabindex="-1">
+      <a class="catalog-entry" href="salonest/index.html" aria-label="Ver aplicación SALONEST">
+        <h3 class="catalog-brand"><img src="assets/salonest-isotipo.webp" width="220" height="195" alt="" loading="lazy">
+<img src="assets/salonest-logotipo.webp" width="600" height="187" alt="SALONEST" loading="lazy"></h3>
+        <div class="catalog-copy">
+          <p>Gestiona tu agenda, tus clientas y el trabajo de tu salón.</p>
+          <div class="catalog-footer">
+            <span class="catalog-platform">Android · Sin internet</span>
+            <span class="catalog-action">Ver aplicación</span>
+          </div>
+        </div>
+      </a>
+    </article>
   </div>
 </section>
 <section class="wrap" id="contacto">
@@ -39,5 +66,6 @@
 </section>
 </main>
 <footer><div class="wrap"><span>Bryonixa</span><a href="https://wa.me/5352378900?text=Hola%2C%20necesito%20ayuda%20con%20una%20aplicaci%C3%B3n%20de%20Bryonixa.">Atención al cliente</a></div></footer>
+<script src="assets/menu.js" defer></script>
 </body>
 </html>
